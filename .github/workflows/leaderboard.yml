@@ -3,7 +3,8 @@ on:
   issues: {types: [opened, reopened]}
   schedule: [{cron: '17 3 * * *'}]
   workflow_dispatch:
-permissions: {contents: write, issues: write}
+# pull-requests: read matters. Without it, GitHub reports 0 merged pull requests for everyone and gives no error.
+permissions: {contents: write, issues: write, pull-requests: read}
 # One run at a time. Each run handles every open request, so a skipped run loses nothing.
 concurrency: {group: leaderboard, cancel-in-progress: false}
 jobs:
