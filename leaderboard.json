@@ -1,1 +1,27 @@
-{"updated":null,"seasons":{}}
+{
+ "updated": "2026-12-25T09:41:18.523Z",
+ "seasons": {
+  "2026": [
+   {
+    "id": 52625748,
+    "login": "HILAYTRIVEDI",
+    "score": 542,
+    "level": 3,
+    "contributions": 2174,
+    "days": 267,
+    "streak": 19,
+    "merged": 0,
+    "stars": 13,
+    "badges": [
+     "250 active days",
+     "100 in a day",
+     "5 languages"
+    ],
+    "updated": "2026-12-25T09:41:18.523Z",
+    "ai": 0,
+    "linkedin": "",
+    "instagram": ""
+   }
+  ]
+ }
+}
